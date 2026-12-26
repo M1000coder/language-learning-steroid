@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Words to B2 pace",
+    "unit": "words/day",
+    "fields": [
+      {
+        "label": "Target words",
+        "default": 4000.0
+      },
+      {
+        "label": "Known",
+        "default": 1200.0
+      },
+      {
+        "label": "Days",
+        "default": 365.0
+      }
+    ],
+    "expr": "(a-b)/c"
+  },
+  {
+    "name": "Study hours yearly",
+    "unit": "hours/year",
+    "fields": [
+      {
+        "label": "Minutes/day",
+        "default": 25.0
+      },
+      {
+        "label": "Days/week",
+        "default": 6.0
+      }
+    ],
+    "expr": "a/60*b*52"
+  },
+  {
+    "name": "Flashcard reviews",
+    "unit": "reviews/day",
+    "fields": [
+      {
+        "label": "New/day",
+        "default": 15.0
+      },
+      {
+        "label": "Review ratio",
+        "default": 6.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Retention estimate",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Reviews done",
+        "default": 420.0
+      },
+      {
+        "label": "Due",
+        "default": 500.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Speaking minutes weekly",
+    "unit": "minutes",
+    "fields": [
+      {
+        "label": "Sessions",
+        "default": 3.0
+      },
+      {
+        "label": "Minutes each",
+        "default": 25.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Listening hours to goal",
+    "unit": "weeks",
+    "fields": [
+      {
+        "label": "Goal hours",
+        "default": 120.0
+      },
+      {
+        "label": "Hours/week",
+        "default": 3.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Vocabulary coverage",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Known words",
+        "default": 2500.0
+      },
+      {
+        "label": "Common words",
+        "default": 3000.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Streak repair value",
+    "unit": "days saved",
+    "fields": [
+      {
+        "label": "Streak",
+        "default": 86.0
+      },
+      {
+        "label": "Freezes",
+        "default": 2.0
+      }
+    ],
+    "expr": "a+b"
+  },
+  {
+    "name": "Course cost per hour",
+    "unit": "\u20ac/hour",
+    "fields": [
+      {
+        "label": "Course (\u20ac)",
+        "default": 180.0
+      },
+      {
+        "label": "Hours",
+        "default": 45.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Reading speed gain",
+    "unit": "words/min",
+    "fields": [
+      {
+        "label": "Now",
+        "default": 85.0
+      },
+      {
+        "label": "Goal",
+        "default": 140.0
+      }
+    ],
+    "expr": "b-a"
+  },
+  {
+    "name": "Immersion trip budget",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Days",
+        "default": 14.0
+      },
+      {
+        "label": "\u20ac/day",
+        "default": 65.0
+      },
+      {
+        "label": "Travel (\u20ac)",
+        "default": 220.0
+      }
+    ],
+    "expr": "a*b+c"
+  },
+  {
+    "name": "Grammar drills score",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Correct",
+        "default": 38.0
+      },
+      {
+        "label": "Total",
+        "default": 50.0
+      }
+    ],
+    "expr": "a/b*100"
+  }
+]
